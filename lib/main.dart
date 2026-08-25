@@ -1,3 +1,4 @@
+// ==================== CHECKPOINT 1 - COMMENTED ====================
 // import 'package:flutter/material.dart';
 
 // void main(){
@@ -8,7 +9,7 @@
 //   );
 // }
 
-
+// ==================== CHECKPOINT 2 - COMMENTED ====================
 // import 'package:flutter/material.dart';
 
 // void main(){
@@ -27,7 +28,7 @@
 //   );
 // }
 
-
+// ==================== CHECKPOINT 3 - COMMENTED ====================
 // import 'package:flutter/material.dart';
 // void main() {
 //   runApp(
@@ -70,7 +71,7 @@
 //   );
 // }
 
-
+// ==================== CHECKPOINT 4 - COMMENTED ====================
 // import 'package:flutter/material.dart';
 // void main() {
 //   runApp(const MyApp());
@@ -104,7 +105,7 @@
 //   }
 // }
 
-
+// ==================== CHECKPOINT 5 - COMMENTED ====================
 // import 'package:flutter/material.dart';
 
 // void main() {
@@ -161,3 +162,70 @@
 //     );
 //   }
 // }
+
+// ==================== CHECKPOINT 6 - FINAL ACTIVE CODE ====================
+
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: HomePage(),
+    );
+  }
+}
+
+class HomePage extends StatelessWidget {
+  const HomePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Abdulwahab Badirah - HomePage'),
+      ),
+      body: Center(
+        child: ElevatedButton(
+          child: const Text('Open Login Page'),
+          onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (context) => const LoginPage(),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+class LoginPage extends StatelessWidget {
+  const LoginPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('LoginPage'),
+      ),
+      body: Center(
+        child: ElevatedButton(
+          child: const Text('Back to Home'),
+          onPressed: () {
+            Navigator.pop(context);
+          },
+        ),
+      ),
+    );
+  }
+}
